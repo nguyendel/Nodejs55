@@ -1,0 +1,3 @@
+//FILE CHỨA HĂNG SỐ DÙNG CHUNG LẤY TƯ FILE .ENV
+
+export const DATABASE_URL = process.env.DATABASE_URL
