@@ -23,8 +23,7 @@ app.use(express.json()); //middleware để parse body của request có định
 
 // Thiết lập truy cập domain bằng CORS
 // app.use(cors({origin: "*"})); //cho phép tất cả các domain được phép truy cập vào server
-app.use(cors({origin: ["http://localhost:3000/", "https://google.com"]})); //cho phép các domain nào được phép truy cập vào server
-
+app.use(cors({ origin: ["http://localhost:3000", "https://google.com"] })); //cho phép các domain nào được phép truy cập vào server, bỏ dấu / ở cuối để tránh lỗi CORS khi frontend gửi request đến server
 // ========== Định Nghĩa API ==========
 //root
 app.use("/api", rootRouter);

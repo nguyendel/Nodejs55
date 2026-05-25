@@ -76,7 +76,7 @@ export const articleService = {
         console.log(page, pageSize);
 
         const PAGE_DEFAULT = 1;
-        const PAGE_SIZE_DEFAULT = 10;
+        const PAGE_SIZE_DEFAULT = 3;//binh thuong la 10, nhưng để test phân trang thì để 3 cho dễ test
         // chuyển page và pageSize từ string sang number, nếu không có giá trị thì mặc định page = 1, pageSize = 10
         page = Number(page) || PAGE_DEFAULT;
         pageSize = Number(pageSize) || PAGE_SIZE_DEFAULT;
@@ -109,13 +109,13 @@ export const articleService = {
 
         // console.log(res);
         // return res;
-        return {
-            item: res,
-            totalItems: totalItems,
-            totalPages: totalPages,
-            currentPage: page,
-            pageSize: pageSize,
-        }
+       return {
+        items: res,
+        totalItems: totalItems,
+        totalPages: totalPages,
+        currentPage: page,
+        pageSize: pageSize,
+       };
     },//End findAll
 
     //================ 
